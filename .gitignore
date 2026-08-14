@@ -5,6 +5,10 @@ flows_cred*.json
 .sessions.json
 settings.js
 
+# Firmware secrets
+secrets.h
+!secrets.h.example
+
 # Environment files and keys
 .env
 .env.*
