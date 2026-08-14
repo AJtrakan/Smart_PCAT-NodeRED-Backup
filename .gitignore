@@ -1,0 +1,25 @@
+# Node-RED secrets and runtime files
+flows_cred.json
+flows_cred*.json
+.config.runtime.json
+.sessions.json
+settings.js
+
+# Environment files and keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Dependencies, logs, and temporary files
+node_modules/
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
